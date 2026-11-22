@@ -61,6 +61,10 @@ The [Juice Shop example](https://github.com/appsec-foundry/appsec-verifier/tree/
 
 - [**Requirement Harvester**](https://github.com/appsec-foundry/appsec-tools/tree/main/requirement-harvester) reads requirements from websites and wikis and writes them to an OSCAL catalog in YAML.
 
+## AppSec CLI
+
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue)](https://github.com/appsec-foundry/appsec-cli/blob/main/LICENSE)
+
 [**appsec-cli**](https://github.com/appsec-foundry/appsec-cli) puts an AppSec team's tools into one command-line tool for development teams. All tools share the same options, result format, and exit codes, so CI jobs and coding agents can call each of them the same way. The example setup contains Security Score and commands from appsec-analyzer and appsec-verifier; you can replace them with your own tools. appsec-cli is an early alpha version.
 
 ## aiscb: AI Secure Coding Baseline
