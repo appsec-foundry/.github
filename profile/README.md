@@ -63,18 +63,21 @@ The [Juice Shop example](https://github.com/appsec-foundry/appsec-verifier/tree/
 
 ## AppSec CLI
 
+[![Status: alpha](https://img.shields.io/badge/status-alpha-orange)](https://github.com/appsec-foundry/appsec-cli)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue)](https://github.com/appsec-foundry/appsec-cli/blob/main/LICENSE)
 
-[**appsec-cli**](https://github.com/appsec-foundry/appsec-cli) puts an AppSec team's tools into one command-line tool for development teams. All tools share the same options, result format, and exit codes, so CI jobs and coding agents can call each of them the same way. The example setup contains Security Score and commands from appsec-analyzer and appsec-verifier; you can replace them with your own tools. appsec-cli is an early alpha version.
+[**appsec-cli**](https://github.com/appsec-foundry/appsec-cli) bundles the security tools of an AppSec team into one command-line tool for development teams. The AppSec team picks the tools and pins their versions in a release, and developers install it with pipx. All tools share the same options, result format, and exit codes, so CI jobs and coding agents can call each of them the same way. appsec-cli has no server. The tools run on the developer's machine or the CI runner.
 
 <a href="https://github.com/appsec-foundry/appsec-cli">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/appsec-foundry/.github/main/profile/images/cli-start-page-dark.png">
-  <img src="https://raw.githubusercontent.com/appsec-foundry/.github/main/profile/images/cli-start-page.png" alt="Start page of appsec-cli in the terminal: the tools of the example setup with an example call each, and the next steps" width="100%">
+  <img src="https://raw.githubusercontent.com/appsec-foundry/.github/main/profile/images/cli-start-page.png" alt="Start page of appsec-cli in the terminal: the tools of the example setup, most of them with an example call, and the next steps" width="100%">
 </picture>
 </a>
 
-<sub>Start page of appsec-cli with the example setup. Each tool is listed with an example call, followed by the next steps.</sub>
+<sub>Running `appsec-cli` without arguments lists the installed tools, most of them with an example call, and the next steps.</sub>
+
+The example setup contains Security Score and commands from appsec-analyzer and appsec-verifier. You can replace them with your own tools or add more.
 
 ## aiscb: AI Secure Coding Baseline
 
