@@ -67,6 +67,15 @@ The [Juice Shop example](https://github.com/appsec-foundry/appsec-verifier/tree/
 
 [**appsec-cli**](https://github.com/appsec-foundry/appsec-cli) puts an AppSec team's tools into one command-line tool for development teams. All tools share the same options, result format, and exit codes, so CI jobs and coding agents can call each of them the same way. The example setup contains Security Score and commands from appsec-analyzer and appsec-verifier; you can replace them with your own tools. appsec-cli is an early alpha version.
 
+<a href="https://github.com/appsec-foundry/appsec-cli">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/appsec-foundry/.github/main/profile/images/cli-start-page-dark.png">
+  <img src="https://raw.githubusercontent.com/appsec-foundry/.github/main/profile/images/cli-start-page.png" alt="Start page of appsec-cli in the terminal: the tools of the example setup with an example call each, and the next steps" width="100%">
+</picture>
+</a>
+
+<sub>Start page of appsec-cli with the example setup. Each tool is listed with an example call, followed by the next steps.</sub>
+
 ## aiscb: AI Secure Coding Baseline
 
 [![Latest release](https://img.shields.io/github/v/release/appsec-foundry/aiscb)](https://github.com/appsec-foundry/aiscb/releases/latest)
