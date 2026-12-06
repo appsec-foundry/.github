@@ -10,7 +10,7 @@ Open-source application security projects, mostly with an AI focus.
 - Writes a Markdown report and a YAML data file, and exports to PDF, HTML, and other formats.
 - Opens the findings in Claude Code or Codex for further analysis.
 
-<a href="https://github.com/appsec-foundry/appsec-analyzer-examples">
+<a href="https://appsec-foundry.github.io/appsec-analyzer-examples/juice-shop/appsec-assessment-juice-shop-standard.html">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/appsec-foundry/.github/main/profile/images/advisor-figure1-v3-dark.png">
   <img src="https://raw.githubusercontent.com/appsec-foundry/.github/main/profile/images/advisor-figure1-v3.png" alt="Excerpt from the architecture diagram of an OWASP Juice Shop assessment: internet attacker and users, trust boundaries, and the authentication component with its findings and assets" width="100%">
@@ -19,7 +19,7 @@ Open-source application security projects, mostly with an AI focus.
 
 <sub>Excerpt from an OWASP Juice Shop assessment, created with appsec-advisor: the architecture derived from the repository, with findings per component and the assets each layer stores.</sub>
 
-[**appsec-analyzer-examples**](https://github.com/appsec-foundry/appsec-analyzer-examples) has example reports for OWASP Juice Shop and DVWA as Markdown and YAML files, with all diagrams as SVG.
+The [OWASP Juice Shop report](https://appsec-foundry.github.io/appsec-analyzer-examples/juice-shop/appsec-assessment-juice-shop-standard.html) shows a complete assessment in the browser. [**appsec-analyzer-examples**](https://github.com/appsec-foundry/appsec-analyzer-examples) has more example reports for Juice Shop and DVWA as Markdown and YAML files, with all diagrams as SVG.
 
 ## AppSec Verifier
 
@@ -40,7 +40,7 @@ Open-source application security projects, mostly with an AI focus.
 
 <sub>Evidence image from a run against OWASP Juice Shop. A single quote in the search parameter `q` causes a database error and two quotes do not, so the Verifier confirms the SQL injection.</sub>
 
-The [Juice Shop example](https://github.com/appsec-foundry/appsec-verifier/tree/main/examples/juice-shop) has the complete run with console log, report, and all evidence images.
+The [Juice Shop example](https://github.com/appsec-foundry/appsec-verifier/tree/main/examples/juice-shop) has the complete run with console log, report, and all evidence images. The [annotated Juice Shop report](https://appsec-foundry.github.io/appsec-analyzer-examples/juice-shop/appsec-assessment-juice-shop-standard.annotated.html) shows the appsec-analyzer assessment with the Verifier results added.
 
 ## AppSec Tools
 
