@@ -19,7 +19,7 @@ Open-source application security projects, mostly with an AI focus.
 
 <sub>Excerpt from an OWASP Juice Shop assessment, created with appsec-advisor: the architecture derived from the repository, with findings per component and the assets each layer stores.</sub>
 
-The [OWASP Juice Shop report](https://appsec-foundry.github.io/appsec-analyzer-examples/juice-shop/appsec-assessment-juice-shop-standard.html) shows a complete assessment in the browser. [**appsec-analyzer-examples**](https://github.com/appsec-foundry/appsec-analyzer-examples) has more example reports for Juice Shop and DVWA as Markdown and YAML files, with all diagrams as SVG.
+The [latest OWASP Juice Shop report](https://appsec-foundry.github.io/appsec-analyzer-examples/juice-shop/appsec-assessment-juice-shop-standard.html) shows a complete assessment in the browser. [**appsec-analyzer-examples**](https://github.com/appsec-foundry/appsec-analyzer-examples) has the reports of all example applications, with diagrams as SVG and the results as YAML and SARIF.
 
 ## AppSec Verifier
 
